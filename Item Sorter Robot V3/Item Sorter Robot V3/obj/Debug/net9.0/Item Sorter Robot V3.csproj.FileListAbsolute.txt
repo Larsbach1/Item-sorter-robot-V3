@@ -1,0 +1,15 @@
+C:\Users\LarsB\OneDrive - Danmarks Tekniske Universitet\Studie\Industrial Programming\Coding projects\Item Sorter Robot V3\Item Sorter Robot V3\bin\Debug\net9.0\Item Sorter Robot V3.exe
+C:\Users\LarsB\OneDrive - Danmarks Tekniske Universitet\Studie\Industrial Programming\Coding projects\Item Sorter Robot V3\Item Sorter Robot V3\bin\Debug\net9.0\Item Sorter Robot V3.deps.json
+C:\Users\LarsB\OneDrive - Danmarks Tekniske Universitet\Studie\Industrial Programming\Coding projects\Item Sorter Robot V3\Item Sorter Robot V3\bin\Debug\net9.0\Item Sorter Robot V3.runtimeconfig.json
+C:\Users\LarsB\OneDrive - Danmarks Tekniske Universitet\Studie\Industrial Programming\Coding projects\Item Sorter Robot V3\Item Sorter Robot V3\bin\Debug\net9.0\Item Sorter Robot V3.dll
+C:\Users\LarsB\OneDrive - Danmarks Tekniske Universitet\Studie\Industrial Programming\Coding projects\Item Sorter Robot V3\Item Sorter Robot V3\bin\Debug\net9.0\Item Sorter Robot V3.pdb
+C:\Users\LarsB\OneDrive - Danmarks Tekniske Universitet\Studie\Industrial Programming\Coding projects\Item Sorter Robot V3\Item Sorter Robot V3\obj\Debug\net9.0\Item Sorter Robot V3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LarsB\OneDrive - Danmarks Tekniske Universitet\Studie\Industrial Programming\Coding projects\Item Sorter Robot V3\Item Sorter Robot V3\obj\Debug\net9.0\Item Sorter Robot V3.AssemblyInfoInputs.cache
+C:\Users\LarsB\OneDrive - Danmarks Tekniske Universitet\Studie\Industrial Programming\Coding projects\Item Sorter Robot V3\Item Sorter Robot V3\obj\Debug\net9.0\Item Sorter Robot V3.AssemblyInfo.cs
+C:\Users\LarsB\OneDrive - Danmarks Tekniske Universitet\Studie\Industrial Programming\Coding projects\Item Sorter Robot V3\Item Sorter Robot V3\obj\Debug\net9.0\Item Sorter Robot V3.csproj.CoreCompileInputs.cache
+C:\Users\LarsB\OneDrive - Danmarks Tekniske Universitet\Studie\Industrial Programming\Coding projects\Item Sorter Robot V3\Item Sorter Robot V3\obj\Debug\net9.0\Item Sorter Robot V3.dll
+C:\Users\LarsB\OneDrive - Danmarks Tekniske Universitet\Studie\Industrial Programming\Coding projects\Item Sorter Robot V3\Item Sorter Robot V3\obj\Debug\net9.0\refint\Item Sorter Robot V3.dll
+C:\Users\LarsB\OneDrive - Danmarks Tekniske Universitet\Studie\Industrial Programming\Coding projects\Item Sorter Robot V3\Item Sorter Robot V3\obj\Debug\net9.0\Item Sorter Robot V3.pdb
+C:\Users\LarsB\OneDrive - Danmarks Tekniske Universitet\Studie\Industrial Programming\Coding projects\Item Sorter Robot V3\Item Sorter Robot V3\obj\Debug\net9.0\Item Sorter Robot V3.genruntimeconfig.cache
+C:\Users\LarsB\OneDrive - Danmarks Tekniske Universitet\Studie\Industrial Programming\Coding projects\Item Sorter Robot V3\Item Sorter Robot V3\obj\Debug\net9.0\ref\Item Sorter Robot V3.dll
+C:\Users\LarsB\OneDrive - Danmarks Tekniske Universitet\Studie\Industrial Programming\Coding projects\Item Sorter Robot V3\Item Sorter Robot V3\obj\Debug\net9.0\Item Sorter Robot V3.sourcelink.json
